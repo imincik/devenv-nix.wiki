@@ -7,7 +7,7 @@ List of Devenv patches applied to Nix in https://github.com/domenkozar/nix/commi
 * https://github.com/domenkozar/nix/commit/096bf7dbff979e59bb795fac4a00d3dd6ec84d2d : include .devenv/flake.json and .devenv/devenv.json - SQUASH to "add devenv files support"
 * https://github.com/domenkozar/nix/commit/76f1f180f150ef7410daa1f560e5c8fec5a672ac : properly include .devenv.flake.nix from subdirectories - SQUASH to "add devenv files support"
 * https://github.com/domenkozar/nix/commit/0705f3b8a4a018ee54f1f2a3716724f32da05284 : include devenv.local.nix and .env - SQUASH to "add devenv files support"
-* https://github.com/domenkozar/nix/commit/005e5a25e37cde0214dd1e5e0daa0725fbf94957 : flake.nix: remove libgit2 src override - DROP ?
+* https://github.com/domenkozar/nix/commit/005e5a25e37cde0214dd1e5e0daa0725fbf94957 : flake.nix: remove libgit2 src override - DROP or APPLY UPSTREAM
 * https://github.com/domenkozar/nix/commit/bc52ad4b843f61630b36fa1a67b32647e5a80e84 : remove boehm patch since it's in nixpkgs - DROP or APPLY UPSTREAM (if not already)
 * https://github.com/domenkozar/nix/commit/1eedb7e803aaf182849baace48b2e742434b2c50 : make it compile - SQUASH to "add devenv files support"
 * https://github.com/domenkozar/nix/commit/d447ad83211f86deefa1a3d7c1f6ad02433f1570 : remove language restrictions on flakes - KEEP
