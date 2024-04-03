@@ -1,4 +1,4 @@
-# Devenv patches applied to Nix
+# Devenv Nix patches cleanup
 
 List of Devenv patches applied to Nix in https://github.com/domenkozar/nix/commits/devenv-2.21 since Feb 15, 2024 .
 
