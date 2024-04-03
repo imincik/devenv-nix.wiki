@@ -1,4 +1,6 @@
-# Patches
+# Devenv patches applied to Nix
+
+List of Devenv patches applied to Nix in https://github.com/domenkozar/nix/commits/devenv-2.21 since Feb 15, 2024 .
 
 * patches/138a98698dc76ea207c746f82db50eac70255755.patch: support .devenv.flake.nix using git 2, include git untracked files - SQUASH to "add devenv files support"
 * patches/cf070a0323eb6993a1207712e4c869b3444d1679.patch: support .devenv.flake.nix and devenv.lock - SQUASH to "add devenv files support"
