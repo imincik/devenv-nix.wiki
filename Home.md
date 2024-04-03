@@ -6,7 +6,7 @@
 * patches/76f1f180f150ef7410daa1f560e5c8fec5a672ac.patch: properly include .devenv.flake.nix from subdirectories - SQUASH to "add devenv files support"
 * patches/0705f3b8a4a018ee54f1f2a3716724f32da05284.patch: include devenv.local.nix and .env - SQUASH to "add devenv files support"
 * patches/005e5a25e37cde0214dd1e5e0daa0725fbf94957.patch: flake.nix: remove libgit2 src override - DROP ?
-* patches/bc52ad4b843f61630b36fa1a67b32647e5a80e84.patch: remove boehm patch since it's in nixpkgs - DROP
+* patches/bc52ad4b843f61630b36fa1a67b32647e5a80e84.patch: remove boehm patch since it's in nixpkgs - DROP or APPLY UPSTREAM (if not already)
 * patches/1eedb7e803aaf182849baace48b2e742434b2c50.patch: make it compile - SQUASH to "add devenv files support"
 * patches/d447ad83211f86deefa1a3d7c1f6ad02433f1570.patch: remove language restrictions on flakes - KEEP
 * patches/84c3cf4ebeadbbe8e7ccfcece34c039b84880742.patch: Move the error message to the bottom when showing traces - KEEP or APPLY UPSTREAM
