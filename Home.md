@@ -28,7 +28,7 @@ List of Devenv patches applied to Nix in https://github.com/domenkozar/nix/commi
 
 * https://github.com/domenkozar/nix/commit/bc52ad4b843f61630b36fa1a67b32647e5a80e84 
   * remove boehm patch since it's in nixpkgs
-  * APPLY UPSTREAM AND DROP
+  * DROP (already in upstream)
 
 * https://github.com/domenkozar/nix/commit/1eedb7e803aaf182849baace48b2e742434b2c50 
   * make it compile
