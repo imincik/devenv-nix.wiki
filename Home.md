@@ -99,6 +99,6 @@ List of Devenv patches applied to Nix in https://github.com/domenkozar/nix/commi
 
 * Lot of patches just add support for Devenv files (`.devenv*`). These should be squashed to single patch.
 * Some patches add some other features needed by Devenv. These should be kept in separate patches.
-* Some patches contain changes not related to Devenv and are already present in Nix. These shoud be dropped.
-* Some patches contain small changes not related to Devenv and are not presend in Nix. These should be applied upstream.
-* 2 patches contain signifficant changes not directly related to Devenv and are not present in Nix ! These should be applied upstream.
+* Some patches contain changes not related to Devenv and are already present in Nix. These should be dropped.
+* Some patches contain small changes not related to Devenv and are not present in Nix. These should be applied upstream.
+* 2 patches contain significant changes not directly related to Devenv and are not present in Nix ! These should be applied upstream.
