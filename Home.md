@@ -32,7 +32,7 @@ List of Devenv patches applied to Nix in https://github.com/domenkozar/nix/commi
 
 * https://github.com/domenkozar/nix/commit/1eedb7e803aaf182849baace48b2e742434b2c50 
   * make it compile
-  * SQUASH to "add devenv files support"
+  * SQUASH to "add devenv files support" AND re-evaluate changes to `flake.nix` and `package.nix`
 
 * https://github.com/domenkozar/nix/commit/d447ad83211f86deefa1a3d7c1f6ad02433f1570 
   * remove language restrictions on flakes
